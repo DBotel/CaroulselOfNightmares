@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0d7359f4875dd34e99c216035497ea3, type: 3}
+  m_Name: SO_PC_PlayerStats
+  m_EditorClassIdentifier: 
+  damageRangeBase: 20
+  damageMeeleBase: 10
+  damageFlatRangeAdd: 0
+  damageFlatMeeleAdd: 0
+  damageMultiply: 1
+  damageAddPercentage: 0
+  attackRangeSpeedBase: 1
+  attackMeeleSpeedBase: 5.5
+  attackRangeSpeedFlatAdd: 0
+  attackMeeleSpeedFlatAdd: 0
+  attackRangeSpeedMultiply: 1
+  attackMeeleSpeedMultiply: 1
+  attackRangeSpeedClamp: 5
+  attackMeeleSpeedClamp: 10
+  colliderRangeWidth: 0
+  colliderRangeHeight: 0
+  colliderMeeleWidth: 0
+  colliderMeeleHeight: 0
+  projectileQuantity: 0
+  projectileDuration: 0
+  projectileSpeed: 7
+  projectileRange: 8
+  healthMax: 100
+  resistence: 0
+  vulnerabilityAddTime: 0
+  movement: 1.2
+  movementClamp: 2
+  luck: 0
+  Dependencies: {fileID: 0}
+  StatsList: []

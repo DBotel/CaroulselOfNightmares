@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7e9fb9ae819584e80f2622b5bd2bee, type: 3}
+  m_Name: Monociclo_Rom2
+  m_EditorClassIdentifier: 
+  type: 1
+  maxHP: 30
+  damage_StunTime: 0.27
+  attackRange: 5.55
+  fireRate: 2
+  randomFireRate: 1
+  minFireRate: 1.8
+  maxFireRate: 2.6
+  bulletSpeed: 0
+  bulletDamage: 0
+  bulletPrefab: {fileID: 0}
+  detectRange: 0
+  speed: 3
+  waitToChase: 0.3
+  collideDamage: 0
+  baloon_explosionRange: 0
+  baloon_explosionTime: 0
+  baloon_explosionDamage: 0
+  baloon_hitDamage: 0
+  monocicle_velocityAttack: 16
+  monocicle_timeToAttack: 0.8
+  monocicle_attackDamage: 20
+  morter_bulletVelocity: 0
+  morter_bulletShotVelocity: 0
+  morter_bulletLandVelocity: 0
+  morter_bulletTimePreLand: 0
+  morter_bulletTimeToLand: 0
+  morter_bulletDamage: 0
+  recoverFromAttackAnim: 1
+  recover_time: 2
+  attackAnim: 1
+  walkAnim: 0
+  hitAnim: 0
+  idleAnim: 0

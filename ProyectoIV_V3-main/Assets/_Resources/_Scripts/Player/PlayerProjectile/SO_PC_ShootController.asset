@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc58d163563634b4cb08ad4f0c5f9b53, type: 3}
+  m_Name: SO_PC_ShootController
+  m_EditorClassIdentifier: 
+  projectileContact:
+    serializedVersion: 2
+    m_Bits: 0
+  projectileMaterial: {fileID: 0}
+  damage: 0
+  size: {x: 0, y: 0}
+  duration: 0
+  speed: 7
+  range: 8
+  SOVectorForward: {fileID: 11400000, guid: 409a39347448bd445b1a912ff40e5006, type: 2}

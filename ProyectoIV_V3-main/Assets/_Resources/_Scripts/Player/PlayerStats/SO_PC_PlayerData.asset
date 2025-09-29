@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82b7b1c638c45e747901644df39959da, type: 3}
+  m_Name: SO_PC_PlayerData
+  m_EditorClassIdentifier: 
+  runAcceleration: 130
+  runSpeed: 30
+  drag: 20
+  rotationAcceleration: 70
+  maxRotationSpeed: 150
+  rotationThreshold: 0.6
+  rotationLeapSpeed: 8

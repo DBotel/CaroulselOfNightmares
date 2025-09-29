@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Boss_ManoDer_Stone
+  m_Controller: {fileID: 9100000, guid: 1dfe25ede924fb24ea35cd4c97062030, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 5684ef0773788cb49a41988dc9712179, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7bd7be53a4a08284aba4d231563ba84c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 88cf8c69a0cbfca478952a6f380bc48c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f732f0a4c919ba74abbdb18ecc9074f3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5462dc940fe56104e885dbbc41d42f56, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7cb0dc45bba580b42a397f5bca4afe26, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 73d45d8d98b64a149b2fea7e825e4945, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e5a66f7ba2794434f9f04011dcb28d3a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 339fd565918e5854bacf020fcd5420d4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1af0d376dadfcc649872fe4585632453, type: 2}
